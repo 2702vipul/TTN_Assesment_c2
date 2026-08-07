@@ -61,7 +61,7 @@ qa-ai-practical-assessment/
 
 ```bash
 # 1. Clone the repository
-git clone <https://github.com/ShubhToTheNew/TTN_Assesment.git>
+git clone <https://github.com/2702vipul/TTN_Assesment_c2>
 cd qa-ai-practical-assessment
 
 # 2. Install dependencies
