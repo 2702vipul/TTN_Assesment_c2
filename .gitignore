@@ -1,0 +1,21 @@
+
+# Dependencies
+node_modules/
+
+# Playwright / test run artifacts (regenerate with npm test)
+/test-results/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+allure-report/
+allure-results/
+**/playwright-report/
+PrismStructure/screenshots/
+screenshots/
+
+# Keep only lightweight assessment evidence (README + 2 PNGs)
+!PrismStructure/execution-reports/final-run-evidence/
+!PrismStructure/execution-reports/final-run-evidence/**
+
+# Playwright
+/playwright-report/

@@ -1,0 +1,9 @@
+Test ID,Test Title,Type,Category,Priority,Preconditions,Test Steps,Expected Result,Automation ID,Status
+TC_MAN_01,User registration with valid details,Functional,Smoke,High,User on homepage,"1. Click Sign in\n2. Click Register\n3. Fill all mandatory fields\n4. Submit",User redirected to login page and can sign in,TC_UI_01,Passed
+TC_MAN_02,User login with valid credentials,Functional,Smoke,High,Registered user exists,"1. Open login page\n2. Enter valid email/password\n3. Click Login",User is logged in and leaves login page,TC_UI_01,Passed
+TC_MAN_03,Add multiple products to cart,Functional,Smoke,High,User logged in,"1. Open product pages\n2. Add Pliers and Hammer\n3. Open cart",Products visible in checkout cart,TC_UI_02,Passed
+TC_MAN_04,Checkout with Cash on Delivery and invoice,Functional,Regression,High,Cart has items,"1. Proceed through checkout\n2. Fill billing\n3. Select COD\n4. Confirm twice\n5. Open My Invoices",Invoice generated and visible in account,TC_UI_03,Passed
+TC_MAN_05,Login with invalid password,Functional,Regression,Medium,Registered user exists,"1. Call login API with wrong password",401 Unauthorized returned,TC_API_03,Passed
+TC_MAN_06,API register login and create cart,API,Smoke,High,None,"1. POST /users/register\n2. POST /users/login\n3. POST /carts",201 responses with user id and cart id,TC_API_01;TC_API_04,Passed
+TC_MAN_07,API add product and verify cart,API,Regression,High,Authenticated user with cart,"1. GET /products\n2. POST /carts/{id}\n3. GET /carts/{id}",Cart contains product with correct quantity,TC_API_05,Passed
+TC_MAN_08,API generate invoice from cart,API,Regression,High,Cart has items,"1. POST /invoices with billing payload",201 with invoice_number matching INV-,TC_API_06,Passed
